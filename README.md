@@ -1,5 +1,4 @@
 # MIRROR
-### -Look Closer At Your Online Life
 
 MIRROR is a simple online safety website. It gives people short guides, small working tools and practical challenges for learning how to use the internet safely.
 
@@ -20,28 +19,6 @@ MIRROR is a simple online safety website. It gives people short guides, small wo
 - JavaScript
 - CSS
 - Lucide icons
-
-## Run locally
-
-Install dependencies and start the development server:
-
-```sh
-npm install
-npm run dev
-```
-
-Create a production build with `npm run build`.
-
-## Upload to GitHub
-
-Create an empty repository on GitHub, then connect and push this project:
-
-```sh
-git add .
-git commit -m "Initial project setup"
-git remote add origin https://github.com/<your-username>/<your-repository>.git
-git push -u origin main
-```
 
 ## Project Information
 
